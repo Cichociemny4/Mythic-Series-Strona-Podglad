@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mythic Series - Turnieje E-sportowe</title>
+<meta name="description" content="Oficjalna strona Mythic Series. Śledź kwalifikacje, wyniki i harmonogram profesjonalnych rozgrywek e-sportowych League of Legends. Zapisz się do turnieju już dziś!">
+<meta name="keywords" content="e-sport, turniej, mythic series, gaming, kwalifikacje, wyniki meczów">
+<meta name="author" content="Cichociemny">
+
+<meta property="og:title" content="Mythic Series - Turnieje E-sportowe">
+<meta property="og:description" content="Dołącz do rozgrywek Mythic Series. Sprawdź harmonogram i wyniki Twoich ulubionych drużyn.">
+<meta property="og:image" content="https://mythicseries.pl/img/logo/mythicseries.svg">
+<meta property="og:url" content="https://mythicseries.pl/">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="img/logo/mythicseriesico.svg">
+<link rel="preconnect" href="https://player.twitch.tv">
+<link rel="preconnect" href="https://static.twitchcdn.net">
+<link rel="dns-prefetch" href="https://player.twitch.tv">
+
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+</head>
+
+
+<body>
+    
+<header>
+    <div class="logo">
+                <img src="img/logo/mythicseries.svg" 
+                alt="Mythic Series" width="60">
+        Mythic Series</div>
+    <nav class="main-nav">
+        <button data-view="main" class="active">Strona główna</button>
+        <button data-view="kwali">Kwalifikacje</button>
+        <button data-view="teams">Drużyny</button>
+        <button data-view="matches">Harmonogram</button>
+        <button data-view="score">Wyniki</button>
+        <button data-view="rulebook">Regulamin</button>
+    </nav>
+</header>
+
+<main>
+    <h1 style="display:none;">Mythic Series - Rozgrywki E-sportowe</h1>
+</main>
+
+<!-- WIDOK 1 -->
+
+<div id="main" class="view active">
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <img src="img/logo/mythicseries.svg" 
+                alt="Mythic Series" width="400">
+        <h2>SEZON 1 STARTUJE</h2>
+        <h3>MYTHIC SERIES - MAKE YOUR DESTINY</h3>
+        <!--<h4>Zagościło u nas:</h4>
+        <div class="stats">
+            <div class="stat"><span>3</span>Dywizje</div>
+            <div class="stat"><span>36</span>Drużyny</div>
+            <div class="stat"><span>216+</span>Graczy</div>
+        </div>-->
+    </div>
+</section>
+
+<!-- Dywizje -->
+<!--<section id="divisions" class="fade-in">
+    <h2>Nasze Dywizje</h2>
+    <div class="division-cards">
+        <div class="division-card glow">
+            <div class="icon crown"></div>
+            <h3>Liga 1</h3>
+            <p>Najwyższa dywizja dla najlepszych drużyn</p>
+        </div>
+        <div class="division-card glow">
+            <div class="icon medal"></div>
+            <h3>Liga 2</h3>
+            <p>Druga dywizja dla aspirujących mistrzów</p>
+        </div>
+        <div class="division-card glow">
+            <div class="icon trophy"></div>
+            <h3>Liga 4</h3>
+            <p>Dywizja dla początkujących drużyn</p>
+        </div>
+    </div>
+</section>-->
+
+<!-- Organizatorzy -->
+<section id="roles" class="fade-in">
+    <h2>Organizatorzy</h2>
+
+    <div class="role-buttons">
+        <button data-role="ceo" class="active">
+            Właściciele
+        </button>
+        <button data-role="admin">
+            Administracja
+        </button>
+        <button data-role="cast">
+            Komentatorzy
+        </button>
+        <button data-role="pr">
+            Social Media
+        </button>
+    </div>
+
+    <!-- CEO -->
+    <div class="role-content active" id="ceo">
+        <div class="cards">
+            <div class="card">
+                <img alt="Cichociemny - Właściciel Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ahri_15.jpg">
+                <div class="card-info">
+                <h3>Cichociemny</h3>
+                <p>🔧 Dział Techniczny</p>
+                <p>📢 Dział Social Media</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="Kaczafi - Właściciel Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ezreal_43.jpg">
+                <div class="card-info">
+                <h3>Kaczafi</h3>
+                <p>📋 Dział Administracji</p>
+                <p>🎤 Dział Komentatorski</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="Eryk MKT - Właściciel Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_57.jpg">
+                <div class="card-info">
+                <h3>Eryk MKT</h3>
+                <p>🛡️ Opiekun Społeczności</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN -->
+    <div class="role-content" id="admin">
+        <div class="cards">
+            <div class="card">
+                <img alt="Yoshida - Administrator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Morgana_81.jpg">
+                <div class="card-info">
+                <h3>Yoshida</h3>
+                <p>Administrator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="ShackleD - Administrator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Evelynn_64.jpg">
+                <div class="card-info">
+                <h3>ShackleD</h3>
+                <p>Administrator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="yong - Moderator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/LeeSin_31.jpg">
+                <div class="card-info">
+                <h3>yong</h3>
+                <p>Moderator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="Armor Kicia - Moderator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nautilus_36.jpg">
+                <div class="card-info">
+                <h3>Armor Kicia</h3>
+                <p>Moderator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="sekles - Moderator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/MasterYi_5.jpg">
+                <div class="card-info">
+                <h3>sekles</h3>
+                <p>Moderator</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CAST -->
+    <div class="role-content" id="cast">
+        <div class="cards">
+            <div class="card">
+                <img alt="yasoop - Realizator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Urgot_32.jpg">
+                <div class="card-info">
+                <h3>yasoop</h3>
+                <p>Realizator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="Sekeim - Realizator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/DrMundo_3.jpg">
+                <div class="card-info">
+                <h3>Sekeim</h3>
+                <p>Realizator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="benzi - Komentator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Azir_0.jpg">
+                <div class="card-info">
+                <h3>benzi</h3>
+                <p>Komentator</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="Hattori - Komentator Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lissandra_4.jpg">
+                <div class="card-info">
+                <h3>Hattori</h3>
+                <p>Komentator</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PR -->
+    <div class="role-content" id="pr">
+        <div class="cards">
+            <div class="card">
+                <img alt="inxdamix - Kierownik PR Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/AurelionSol_11.jpg">
+                <div class="card-info">
+                <h3>invdamix</h3>
+                <p>Kierownik ds. PR</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="igorblondyn - Redaktor Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nunu_26.jpg">
+                <div class="card-info">
+                <h3>igorblondyn</h3>
+                <p>Redaktor</p>
+                </div>
+            </div>
+            <div class="card">
+                <img alt="kazuvia - Redaktor Mythic Series" class="avatar" data-src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lux_38.jpg">
+                <div class="card-info">
+                <h3>kazuvia</h3>
+                <p>Redaktor</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Transmisje -->
+<section id="live" class="fade-in">
+    <h2>Transmisje</h2>
+    <p style="display:none;">Oglądaj nasze turnieje na żywo na Twitchu lub sprawdź ostatnie nagrania na YouTube.</p>
+
+    <div class="live-buttons">
+        <button data-platform="twitch" class="active">Twitch</button>
+        <button data-platform="youtube">YouTube</button>
+    </div>
+
+    <div class="live-embed">
+        <iframe id="player" frameborder="0" allowfullscreen scrolling="no"></iframe>
+    </div>
+    
+</section>
+
+
+<!-- Obserwuj nas -->
+<section id="subscribe" class="fade-in">
+    <h2>Obserwuj nas</h2>
+    <div class="sub-cards">
+        <a href="https://www.twitch.tv/mythicseries" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Twitch_Glitch_Logo_Purple.svg/250px-Twitch_Glitch_Logo_Purple.svg.png" 
+            alt="Twitch" width="24" height="24">
+            Twitch
+        </a>
+        <a href="https://www.youtube.com/channel/UCsZuyQhOUomkYjsAEqYiwDA" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_(2017).svg" 
+            alt="YouTube" width="24" height="24">
+            YouTube
+        </a>
+        <a href="https://x.com/SeriesMythic" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg" 
+            alt="X" width="24" height="24">
+            X
+        </a>
+        <a href="https://www.tiktok.com/@mythic.series" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Tiktok_icon.svg" 
+            alt="TikTok" width="24" height="24">
+            TikTok
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61589851342821" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/2023_Facebook_icon.svg" 
+            alt="Facebook" width="24" height="24">
+            Facebook
+        </a>
+        <a href="https://www.instagram.com/mythic.series/" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" 
+            alt="Instagram" width="24" height="24">
+            Instagram
+        </a>
+        <a href="mailto:mythic.series.contact@gmail.com" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/regular/envelope.svg" 
+            alt="Mail" width="24" height="24">
+            Mail
+        </a>
+        <a href="https://discord.gg/3dzgw92swe" target="_blank" rel="noopener noreferrer" class="sub-card">
+            <img src="https://upload.wikimedia.org/wikipedia/fr/4/4f/Discord_Logo_sans_texte.svg" 
+            alt="Discord" width="24" height="24">
+            Discord
+        </a>
+    </div>
+</section>
+</div>
+
+
+
+
+<!-- WIDOK 6 -->
+<div id="kwali" class="view">
+    <section class="qualifiers-section fade-in">
+        <h2>Kwalifikacje Mythic Series</h2>
+        <p>Zapisz się do nadchodzących tur lub sprawdź drabinki.</p>
+
+        <div class="qualifiers-grid">
+            <!-- Karta Turnieju 1 -->
+            <div class="q-card">
+                <div class="q-badge active">Zapisy otwarte</div>
+                <h3>Kwalifikacje #1</h3>
+                <div class="q-info">
+                    <span><i class="icon">📅</i> 22.05.2026</span>
+                    <span><i class="icon">⏰</i> 17:00 CEST</span>
+                    <!--<span><i class="icon">👥</i> 16 Miejsc</span>-->
+                </div>
+                <a href="https://www.challengermode.com/tournaments/94be4c00-e143-4065-f624-08deaf628269?UTM_Campaign=SharedTournament" target="_blank" rel="noopener noreferrer" class="btn-primary">Zapisz drużynę</a>
+                <button onclick="showView('rulebook')" class="btn-secondary">Regulamin</button>
+            </div>
+
+            <!-- Karta Turnieju 2 -->
+            <div class="q-card">
+                <div class="q-badge active">Zapisy otwarte</div>
+                <h3>Kwalifikacje #2</h3>
+                <div class="q-info">
+                    <span><i class="icon">📅</i> 23.05.2026</span>
+                    <span><i class="icon">⏰</i> 17:00 CEST</span>
+                    <!--<span><i class="icon">👥</i> 16 Miejsc</span>-->
+                </div>
+                <a href="https://www.challengermode.com/tournaments/7f12627d-e45b-4874-9500-08deaf628dd5?UTM_Campaign=SharedTournament" target="_blank" rel="noopener noreferrer" class="btn-primary">Zapisz drużynę</a>
+                <button onclick="showView('rulebook')" class="btn-secondary">Regulamin</button>
+            </div>
+
+            <!-- Karta Turnieju 3 -->
+            <div class="q-card">
+                <div class="q-badge active">Zapisy otwarte</div>
+                <h3>Kwalifikacje #3</h3>
+                <div class="q-info">
+                    <span><i class="icon">📅</i> 24.05.2026</span>
+                    <span><i class="icon">⏰</i> 17:00 CEST</span>
+                    <!--<span><i class="icon">👥</i> 16 Miejsc</span>-->
+                </div>
+                <a href="https://www.challengermode.com/tournaments/48c0588e-8b75-4d1e-f627-08deaf628269?UTM_Campaign=SharedTournament" target="_blank" rel="noopener noreferrer" class="btn-primary">Zapisz drużynę</a>
+                <button onclick="showView('rulebook')" class="btn-secondary">Regulamin</button>
+            </div>
+
+            <!-- Karta Turnieju 4 -->
+            <div class="q-card">
+                <div class="q-badge active">Zapisy otwarte</div>
+                <h3>Kwalifikacje #4</h3>
+                <div class="q-info">
+                    <span><i class="icon">📅</i> 29.05.2026</span>
+                    <span><i class="icon">⏰</i> 17:00 CEST</span>
+                    <!--<span><i class="icon">👥</i> 16 Miejsc</span>-->
+                </div>
+                <a href="https://www.challengermode.com/tournaments/2a7674b1-0ad9-4ad3-9f35-08deb66c78a4?UTM_Campaign=SharedTournament" target="_blank" rel="noopener noreferrer" class="btn-primary">Zapisz drużynę</a>
+                <button onclick="showView('rulebook')" class="btn-secondary">Regulamin</button>
+            </div>
+
+            <!-- Karta Turnieju 5 -->
+            <div class="q-card">
+                <div class="q-badge active">Zapisy otwarte</div>
+                <h3>Kwalifikacje #5</h3>
+                <div class="q-info">
+                    <span><i class="icon">📅</i> 30.05.2026</span>
+                    <span><i class="icon">⏰</i> 17:00 CEST</span>
+                    <!--<span><i class="icon">👥</i> 16 Miejsc</span>-->
+                </div>
+                <a href="https://www.challengermode.com/tournaments/dccc7475-8c89-4485-9f36-08deb66c78a4?UTM_Campaign=SharedTournament" target="_blank" rel="noopener noreferrer" class="btn-primary">Zapisz drużynę</a>
+                <button onclick="showView('rulebook')" class="btn-secondary">Regulamin</button>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- WIDOK 2 -->
+<div id="teams" class="view">
+    <section class="placeholder-category">
+        <h2>Drużyny</h2>
+        <p>Coming soon...</p>
+    </section>
+</div>
+
+
+
+
+<!-- WIDOK 3 -->
+<div id="matches" class="view">
+    <section class="placeholder-category">
+        <h2>Harmonogram rozgrywek</h2>
+        <p>Coming soon...</p>
+    </section>
+</div>
+
+
+
+
+<!-- WIDOK 4 -->
+<div id="score" class="view">
+    <section class="placeholder-category">
+        <h2>Wyniki</h2>
+        <p>Coming soon...</p>
+    </section>
+</div>
+
+
+
+
+<!-- WIDOK 5 -->
+<div id="rulebook" class="view">
+    <section class="rulebook-container">
+        <h2>Regulamin rozgrywek</h2>
+<iframe src="Regulamin Mythic Series.pdf#toolbar=0&navpanes=0&scrollbar=0"width="640" height="718" frameborder="0" marginheight="0" marginwidth="0" class="docs-iframe">Loading…</iframe>
+
+</div>
+
+
+
+
+<!-- Partnerzy i współprace -->
+<section id="partners">
+    <div class="partners-container">
+        
+        <!--
+        <div class="partners-left">
+            <h2>Sponsorzy</h2>
+            <div class="partners-list">
+                <div>
+                    <a href="https://" target="_blank">partner 1</a>
+                </div>
+                <div>
+                    <a href="https://" target="_blank">partner 1</a>
+                </div>
+                <div>
+                    <a href="https://" target="_blank">partner 1</a>
+                </div>
+            </div>
+        </div>-->
+
+        <div class="partners-right">
+            <h2>Współprace</h2>
+            <div class="partners-list">
+                <span class="brand">
+                    <a href="https://hub.escore.gg/" target="_blank" rel="noopener noreferrer">
+                        <img src="img/logo/escoregg.svg" 
+                        alt="Escoregg">
+                        escore.gg
+                    </a>
+                </span>
+                <span class="brand">
+                    <a href="https://discord.gg/mNwCYFzwjb" target="_blank" rel="noopener noreferrer">
+                        <img src="img/logo/gsl.png"
+                        alt="Gsl">
+                        gsl
+                    </a>
+                </span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+    &copy; 2026 Cichociemny | Strona stworzona dla Mythic Series. Wszelkie prawa zastrzeżone.
+    <p style="text-align: center; padding-top: 10px; font-size: 12px; color: #666;">Korzystając z serwisu, akceptujesz naszą <a href="polityka.html" target="_blank" rel="noopener noreferrer" style="color: #666;">Politykę Prywatności</a></p>
+</footer>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
